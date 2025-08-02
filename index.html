@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Carta para Mi Novia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #fff7e6, #ffe8b3);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Quicksand', sans-serif;
+      overflow: hidden;
+    }
+
+    .carta-container {
+      perspective: 1000px;
+    }
+
+    .carta {
+      width: 350px;
+      height: 250px;
+      background: #fffbe6;
+      border-radius: 10px;
+      position: relative;
+      transition: transform 1s;
+      transform-style: preserve-3d;
+      cursor: pointer;
+      
+    }
+
+    .carta.abierta {
+      transform: rotateY(180deg);
+    }
+
+    .cara {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      backface-visibility: hidden;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      padding: 20px;
+    }
+
+    .frontal {
+      background: #f4b400;
+      color: #fff;
+      font-size: 24px;
+      font-family: 'Great Vibes', cursive;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+
+    .cara.frontal img {
+  position: absolute;
+  top: 10px;     /* Cambia según preferencia */
+  right: 10px;   /* Usa left: 10px; si prefieres esquina izquierda */
+  width: 80px;   /* Ajusta el tamaño si es necesario */
+  z-index: 2;
+}
+.cara.frontal::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100px;
+  background: #d49f00;
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  border-radius: 10px;
+}
+
+   
+
+  .trasera {
+  position: absolute;          /* MUY IMPORTANTE */
+  top: -180px;                 /* Sube más arriba */
+  left: -450px;                /* Ajusta para centrar horizontal */
+  width: 1200px;
+  height: 600px;
+  background: #fffdf2;
+  transform: rotateY(180deg);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  text-align: center;
+  padding: 20px;
+  box-sizing: border-box;
+  border-radius: 10px;
+  transition: all 0.5s ease;
+  z-index: 2;
+}
+
+
+    .trasera img {
+      width: 120px;
+      margin-bottom: 5px;
+    }
+
+    .trasera h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 28px;
+      color: #d49f00;
+      margin: 10px 0;
+    }
+
+ .trasera p {
+  font-size: 16px;
+  color: #444;
+  margin: 5px 0;       /* espacio arriba y abajo de cada párrafo */
+  line-height: 1.6;    /* espacio entre líneas dentro del párrafo */
+  text-align: center; /* para que el texto quede justificado */
+}
+
+
+
+    .flores {
+      position: absolute;
+      width: 60px;
+      height: 60px;
+      background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Sunflower_from_Silesia2.jpg/640px-Sunflower_from_Silesia2.jpg');
+      background-size: cover;
+      background-position: center;
+      border-radius: 50%;
+      opacity: 0.7;
+      animation: flotar 12s linear infinite;
+    }
+
+   
+
+    .flores:nth-child(1) { top: -40px; left: 10%; animation-delay: 0s; }
+    .flores:nth-child(2) { top: -40px; left: 80%; animation-delay: 3s; }
+
+    @keyframes flotar {
+      0% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(20px) rotate(180deg); }
+      100% { transform: translateY(0) rotate(360deg); }
+    }
+
+      .firma {
+      margin-top: 30px;
+      font-family: 'Great Vibes', cursive;
+      font-size: 28px;
+      color: #d49f00;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="flores"></div>
+  <div class="flores"></div>
+
+  <div class="carta-container">
+
+    <div class="carta" onclick="this.classList.toggle('abierta')">
+
+    
+      <!-- Parte cerrada (frontal) -->
+      <div class="cara frontal">
+        <img src="WG8T.gif" alt="">
+        💌 Haz clic para abrir
+      </div>
+
+      <!-- Parte abierta (trasera) -->
+      <div class="cara trasera">
+        <img src="Pak.gif" alt="Oso con girasoles"> 
+        <h1>Feliz Día de la Novia 🌻</h1>
+        <p>No sabía muy bien cómo empezar esto… así que lo haré por el principio: pensando en ti, en la mejor persona que he conocido.</p><p>Tu sonrisa, tan hermosa, aparece en mi mente y todo se aclara. Esa carita tuya que tanto amo me llena de sentimientos difíciles de explicar… pero fáciles de sentir. Porque contigo todo es especial, todo tiene sentido, todo brilla.</p><p>Quiero desearte un feliz Día de la Novia, y no solo por ser mi novia, sino por ser una mujer maravillosa, valiente, que no se detiene ante nada, que lucha, que sueña y que contagia su luz. Admiro tanto la fuerza con la que enfrentas la vida… y lo afortunado que soy por haber coincidido contigo.</p><p>Gracias por no rendirte. Gracias por ser tú. Gracias por iluminar mi vida solo con existir. Gracias por dejarme llamarte novia, mi compañera de vida, y por hacer que mi mundo se llene de colores solo con un mensaje tuyo.</p><p>Hoy solo quiero recordarte lo mucho que te valoro, lo feliz que me haces, y lo especial que eres para mí.</p><p>Tú no eres cualquier persona… tú eres mi personita preciosa.</p>
+
+<div class="firma">
+  Con todo mi amor,<br>
+  Olmer Ruiz
+</div>
+
+        
+        
+      
+    </div>
+  </div>
+
+</body>
+</html>
